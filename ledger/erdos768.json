@@ -335,6 +335,54 @@
    "spoken": "What other registries showed on 2026-11-17. Palomar: no entry found. DeepMind formal-conjectures: no file for this problem. erdosproblems.com: status open. None of these is a named human reading of the statement.",
    "finding_ids": [],
    "gap_ids": []
+  },
+  {
+   "schema_version": "nm-debrief-v1",
+   "mission_id": "erdos768-2026-11",
+   "pod": "DEBRIEF-math-erdos768",
+   "audience": "briefing",
+   "created_by": "DEBRIEF/tools/watch_external.py",
+   "created_at": "2026-12-11T23:38:01Z",
+   "provenance": {
+    "source": "public data of the Palomar registry, google-deepmind/formal-conjectures and the erdosproblems.com database"
+   },
+   "cycle": "external-2026-12-11",
+   "dated": "2026-12-11",
+   "kind": "replay",
+   "by": null,
+   "preregistered": {
+    "question": "What do other registries show about this claim today?",
+    "rule": "status read from each registry's public data, pinned by commit or entry id; no new checking",
+    "predictions": [],
+    "commit": null,
+    "before_data": false
+   },
+   "outcome": {
+    "verdict": "admitted",
+    "numbers": {
+     "external": {
+      "palomar": {
+       "status": "none found",
+       "entries": [],
+       "searched": "data.palomar-registry.org by problem number and pinned repositories, 2026-12-11"
+      },
+      "formal_conjectures": {
+       "main_statement": "open",
+       "formal_proof_linked": null,
+       "url": "https://github.com/google-deepmind/formal-conjectures/blob/9c07ad104a66d835e6318480010d5c17f940adec/FormalConjectures/ErdosProblems/768.lean",
+       "commit": "9c07ad104a66d835e6318480010d5c17f940adec"
+      },
+      "erdosproblems": {
+       "state": "open",
+       "source": "https://github.com/teorth/erdosproblems/blob/d3c87558c23638707bcc5df1ccbbff3a60f1e4ac/data/problems.yaml",
+       "commit": "d3c87558c23638707bcc5df1ccbbff3a60f1e4ac"
+      }
+     }
+    }
+   },
+   "spoken": "What other registries showed on 2026-12-11. Palomar: no entry found. DeepMind formal-conjectures: main statement marked open. erdosproblems.com: status open. None of these is a named human reading of the statement.",
+   "finding_ids": [],
+   "gap_ids": []
   }
  ],
  "findings": [
